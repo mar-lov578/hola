@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bienvenida - Salud Mental</title>
+  <link rel="stylesheet" href="estilo.css">
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #e9f5e9;
+      text-align: center;
+      flex-direction: column;
+      font-family: Verdana, Arial, sans-serif;
+    }
+
+    .caratula {
+      background-color: #f0faef;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      max-width: 600px;
+      width: 90%;
+    }
+
+    h1 {
+      color: #2b6038;
+      font-family: Georgia, serif;
+    }
+
+    p {
+      color: #123a20;
+      margin: 10px 0;
+    }
+
+    button {
+      background-color: #3c8d50;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #2b6038;
+    }
+
+    input {
+      margin: 5px;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #aaa;
+      width: 80%;
+      max-width: 250px;
+    }
+
+    .login {
+      margin-top: 20px;
+    }
+
+    .error {
+      color: red;
+      font-size: 0.9rem;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="caratula">
+    <h1>Salud Mental - Trastornos de la Conducta Alimentaria</h1>
+    <p>Bienvenid@ a esta página creada con el objetivo de informar, concientizar y acompañar a quienes atraviesan o quieren entender mejor los Trastornos de la Conducta Alimentaria (TCA).</p>
+    <p><strong>Creado por:</strong> Marcia Zamudio</p>
+    <p>Motivación: Quise hacer esta página porque considero importante hablar sobre los TCA, ya que muchas veces se minimizan o se tratan con poca empatía. La información puede ayudar a comprender y acompañar mejor.</p>
+
+    <div class="login">
+      <h3>Iniciar sesión</h3>
+      <input type="text" id="usuario" placeholder="Usuario"><br>
+      <input type="password" id="clave" placeholder="Contraseña"><br>
+      <button onclick="iniciarSesion()">Entrar</button>
+      <p id="error" class="error">Usuario o contraseña incorrectos.</p>
+    </div>
+  </div>
+
+  <script>
+    function iniciarSesion() {
+      const usuario = document.getElementById('usuario').value.trim();
+      const clave = document.getElementById('clave').value.trim();
+      const error = document.getElementById('error');
+
+      // Lista simple de usuarios válidos
+      const usuariosValidos = [
+        { nombre: 'marcia', clave: '1234' },
+        { nombre: 'invitado', clave: 'hola' },
+        { nombre: 'admin', clave: '5678' }
+      ];
+
+      const acceso = usuariosValidos.some(u => u.nombre === usuario && u.clave === clave);
+
+      if (acceso) {
+        window.location.href = 'pagina.html';
+      } else {
+        error.style.display = 'block';
+      }
+    }
+  </script>
+</body>
+</html>

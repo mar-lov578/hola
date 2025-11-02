@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anorexia Nerviosa</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>ANOREXIA NERVIOSA</h1>
+    <div class="frase-caja">
+      “El cuerpo no define tu valor, y la comida no es tu enemiga: es parte de tu bienestar.”
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>¿Qué es la anorexia nerviosa?</h2>
+      <p>
+        La anorexia nerviosa es un trastorno alimentario caracterizado por una restricción voluntaria y persistente de la ingesta de alimentos, motivada por un miedo intenso a ganar peso o a tener una figura considerada “grande” o “imperfecta”. 
+        La persona que la padece mantiene una percepción distorsionada de su propio cuerpo, viéndose con sobrepeso incluso cuando se encuentra peligrosamente delgada.
+      </p>
+      <p>
+        Este trastorno no se trata solo de una preocupación por el cuerpo o la comida: representa una compleja alteración psicológica en la que intervienen factores emocionales, sociales y biológicos. 
+        La anorexia puede llevar a consecuencias físicas graves e incluso ser potencialmente mortal si no se trata a tiempo.
+      </p>
+    </section>
+
+    <section>
+      <h2>Síntomas y signos comunes</h2>
+      <ul>
+        <li>Restricción severa de alimentos o conteo obsesivo de calorías.</li>
+        <li>Pérdida de peso rápida o extrema, a menudo negada por la persona.</li>
+        <li>Miedo intenso a subir de peso, incluso estando en bajo peso.</li>
+        <li>Distorsión de la imagen corporal (verse “gorda” cuando está muy delgada).</li>
+        <li>Ejercicio físico excesivo como método para “compensar”.</li>
+        <li>Uso de ropa holgada para ocultar el cuerpo.</li>
+        <li>Fatiga constante, mareos, uñas quebradizas y caída del cabello.</li>
+        <li>Amenorrea (ausencia de menstruación en mujeres).</li>
+        <li>Aislamiento social, ansiedad o irritabilidad al comer frente a otros.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Causas y factores de riesgo</h2>
+      <p>
+        La anorexia no tiene una causa única, sino que surge de la combinación de múltiples factores:
+      </p>
+      <ul>
+        <li><strong>Factores psicológicos:</strong> baja autoestima, perfeccionismo, necesidad de control, ansiedad, depresión o traumas previos.</li>
+        <li><strong>Factores socioculturales:</strong> presión social por alcanzar ideales de belleza irreales, influencia de redes sociales o de medios que promueven la delgadez extrema.</li>
+        <li><strong>Factores familiares:</strong> ambientes rígidos, exigentes o donde la apariencia física es sobrevalorada.</li>
+        <li><strong>Factores biológicos:</strong> predisposición genética o alteraciones en neurotransmisores que regulan el apetito y el estado de ánimo.</li>
+      </ul>
+      <p>
+        En muchos casos, la anorexia comienza durante la adolescencia, una etapa donde la identidad y la autoimagen se encuentran en desarrollo, lo que la hace especialmente vulnerable.
+      </p>
+    </section>
+
+    <section>
+      <h2>Consecuencias físicas y emocionales</h2>
+      <p>
+        La anorexia puede afectar gravemente al cuerpo y la mente. Entre las consecuencias más comunes se incluyen:
+      </p>
+      <ul>
+        <li>Pérdida extrema de peso y masa muscular.</li>
+        <li>Desnutrición severa y desequilibrio electrolítico.</li>
+        <li>Problemas cardíacos (bradicardia, hipotensión).</li>
+        <li>Daño en órganos vitales como el hígado y los riñones.</li>
+        <li>Problemas óseos (osteopenia u osteoporosis).</li>
+        <li>Trastornos digestivos y hormonales.</li>
+        <li>Depresión, ansiedad, pensamientos autodestructivos o suicidas.</li>
+      </ul>
+      <p>
+        El impacto emocional también es profundo: la persona puede sentirse atrapada, avergonzada o culpable, lo que refuerza el ciclo del trastorno.
+      </p>
+    </section>
+
+    <section>
+      <h2>Tratamiento y recuperación</h2>
+      <p>
+        La recuperación de la anorexia requiere un abordaje integral que incluya tratamiento médico, psicológico y nutricional. 
+        El proceso suele ser largo, pero con acompañamiento adecuado es completamente posible.
+      </p>
+      <ul>
+        <li><strong>Terapia psicológica:</strong> busca modificar los pensamientos distorsionados sobre el cuerpo y la comida, además de abordar la autoestima y el control emocional.</li>
+        <li><strong>Tratamiento médico:</strong> controla las complicaciones físicas derivadas de la desnutrición y estabiliza la salud general del paciente.</li>
+        <li><strong>Reeducación alimentaria:</strong> guiada por un nutricionista, promueve una relación saludable con los alimentos.</li>
+        <li><strong>Apoyo familiar:</strong> es esencial para sostener la recuperación y evitar recaídas.</li>
+      </ul>
+      <p>
+        La intervención temprana es clave. Cuanto antes se detecte el trastorno, mayores son las posibilidades de una recuperación completa.
+      </p>
+    </section>
+
+    <section class="frase-caja">
+      <p>
+         “No necesitas ser más delgada para ser suficiente. Tu valor no depende de tu peso, sino de tu fuerza para sanar.”
+      </p>
+    </section>
+  </main>
+
+    <section>
+      <h2>Porcentaje estimado de población afectada</h2>
+      <ul id="datos"></ul>
+    </section>
+
+    <button onclick="window.location.href='pagina.html'">Volver a la página principal</button>
+  </main>
+<script>
+  const grupos = ["Mujeres", "Hombres", "Adultos", "Adolescentes", "Niños"];
+  const porcentajes = [3.8, 0.8, 2.2, 6.1, 0.6]; // Argentina: segundo país con mayor prevalencia
+
+  const lista = document.getElementById("datos");
+
+  for (let i = 0; i < grupos.length; i++) {
+    const li = document.createElement("li");
+    li.textContent = `${grupos[i]}: ${porcentajes[i]}% (estimado en Argentina)`;
+    lista.appendChild(li);
+  }
+</script>
+<footer>
+    <p>© 2025 - Recursos y apoyo para los TCA | Proyecto educativo</p>
+  </footer>
+</body>
+</html>

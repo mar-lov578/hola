@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ortorexia</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Ortorexia</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>¿Qué es la Ortorexia?</h2>
+      <p>
+        La ortorexia es una obsesión por comer “comida saludable” en exceso, 
+        al punto de que la persona evita cualquier alimento que considere “impuro” o “no sano”.
+        Aunque no está reconocida oficialmente como trastorno en todas las guías médicas,
+        su impacto emocional y social puede ser muy alto.
+      </p>
+    </section>
+
+    <section>
+      <h2>Porcentaje estimado de población afectada</h2>
+      <ul id="datos"></ul>
+    </section>
+
+    <button onclick="window.location.href='pagina.html'">Volver a la página principal</button>
+  </main>
+
+  <script>
+  const grupos = ["Mujeres", "Hombres", "Adultos", "Adolescentes", "Niños"];
+  const porcentajes = [6.5, 5.2, 5.8, 7.0, 2.5]; // auge del culto a la comida sana en Argentina
+
+  const lista = document.getElementById("datos");
+
+  for (let i = 0; i < grupos.length; i++) {
+    const li = document.createElement("li");
+    li.textContent = `${grupos[i]}: ${porcentajes[i]}% (estimado en Argentina)`;
+    lista.appendChild(li);
+  }
+</script>
+
+</body>
+</html>

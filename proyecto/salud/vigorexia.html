@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vigorexia</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Vigorexia</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>¿Qué es la Vigorexia?</h2>
+      <p>
+        La vigorexia, también llamada dismorfia muscular, es un trastorno caracterizado por una obsesión con tener un cuerpo musculoso.
+        Quienes la padecen pueden ejercitarse de forma excesiva y seguir dietas muy estrictas, afectando su salud física y mental.
+      </p>
+    </section>
+
+    <section>
+      <h2>Porcentaje estimado de población afectada</h2>
+      <ul id="datos"></ul>
+    </section>
+
+    <button onclick="window.location.href='pagina.html'">Volver a la página principal</button>
+  </main>
+
+ <script>
+  const grupos = ["Mujeres", "Hombres", "Adultos", "Adolescentes", "Niños"];
+  const porcentajes = [1.0, 4.5, 3.8, 4.0, 0.8]; // tendencia más alta en hombres argentinos
+
+  const lista = document.getElementById("datos");
+
+  for (let i = 0; i < grupos.length; i++) {
+    const li = document.createElement("li");
+    li.textContent = `${grupos[i]}: ${porcentajes[i]}% (estimado en Argentina)`;
+    lista.appendChild(li);
+  }
+</script>
+
+</body>
+</html>
